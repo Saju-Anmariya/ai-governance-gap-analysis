@@ -1,0 +1,128 @@
+{
+  "profile": {
+    "organisation": "Muster IT GmbH",
+    "role": "both",
+    "high_risk": true,
+    "gpai": false,
+    "transparency": true,
+    "workplace": false,
+    "personal_data": true
+  },
+  "answers": {
+    "R01": {
+      "maturity": 3,
+      "owner": "AI Governance Officer",
+      "evidence": "AI Usage Policy v1.0, approved Dec 2026"
+    },
+    "R02": {
+      "maturity": 2,
+      "owner": "Management",
+      "evidence": "RACI drafted, concern channel missing"
+    },
+    "R03": {
+      "maturity": 0,
+      "owner": "",
+      "evidence": ""
+    },
+    "R04": {
+      "maturity": 3,
+      "owner": "AI Governance Officer",
+      "evidence": "AI system register (8 systems)"
+    },
+    "R05": {
+      "maturity": 2,
+      "owner": "AI Governance Officer",
+      "evidence": "Screening in register; MoodSense pilot not yet stopped"
+    },
+    "R06": {
+      "maturity": 3,
+      "owner": "AI Governance Officer",
+      "evidence": "Risk tier with article references per system"
+    },
+    "R07": {
+      "maturity": 1,
+      "owner": "Product Engineering",
+      "evidence": "Generic IT risk register only"
+    },
+    "R08": {
+      "maturity": 1,
+      "owner": "Data Protection Officer",
+      "evidence": "DPIA for TalentRank started; no FRIA"
+    },
+    "R09": {
+      "maturity": 1,
+      "owner": "Product Engineering",
+      "evidence": ""
+    },
+    "R10": {
+      "maturity": 0,
+      "owner": "",
+      "evidence": ""
+    },
+    "R11": {
+      "maturity": 2,
+      "owner": "Data Protection Officer",
+      "evidence": "RoPA entries for Copilot and TalentRank"
+    },
+    "R12": {
+      "maturity": 0,
+      "owner": "",
+      "evidence": ""
+    },
+    "R13": {
+      "maturity": 1,
+      "owner": "IT Security",
+      "evidence": "Logs kept 30 days"
+    },
+    "R14": {
+      "maturity": 1,
+      "owner": "IT Security",
+      "evidence": "Annual pen test, no AI-specific tests"
+    },
+    "R15": {
+      "maturity": 0,
+      "owner": "",
+      "evidence": ""
+    },
+    "R16": {
+      "maturity": 1,
+      "owner": "HR Recruiting",
+      "evidence": "Recruiters review shortlist, no written procedure"
+    },
+    "R17": {
+      "maturity": 0,
+      "owner": "",
+      "evidence": ""
+    },
+    "R18": {
+      "maturity": 1,
+      "owner": "Customer Service",
+      "evidence": "Chatbot disclosure text drafted"
+    },
+    "R19": {
+      "maturity": 0,
+      "owner": "HR Recruiting",
+      "evidence": ""
+    },
+    "R21": {
+      "maturity": 1,
+      "owner": "IT Security",
+      "evidence": ""
+    },
+    "R22": {
+      "maturity": 1,
+      "owner": "IT Security",
+      "evidence": "Data breach process exists; no AI incident process"
+    },
+    "R23": {
+      "maturity": 1,
+      "owner": "Procurement",
+      "evidence": "DPA with Microsoft; no AI clauses"
+    },
+    "R25": {
+      "maturity": 2,
+      "owner": "HR Learning",
+      "evidence": "Copilot safety training (10 slides)"
+    }
+  }
+}
